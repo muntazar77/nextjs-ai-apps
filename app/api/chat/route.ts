@@ -12,6 +12,14 @@ const result = streamText({
             role:"system",
             content : "You are a helpful assistant that helps people find information."
         },
+        {
+            role:"user",
+            content:"Give me a short answer"
+        },
+        {
+            role:"assistant",
+            content:"Sure, I can help with that! What do you need assistance with?"
+        },
         ...convertToModelMessages(messages)
     ]
 });
